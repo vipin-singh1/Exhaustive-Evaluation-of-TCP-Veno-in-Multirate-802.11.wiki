@@ -7,6 +7,6 @@
 * Created basic topology with single AP and WiFi Station.
 * Added the flow monitor to calculate the network statistics.
 * Generated graphs from pcap files based on the simulations of RAA's on the topology.
-### Week 3 (March 26 - May 2, 2018)
+### Week 3 (March 26 - April 2, 2018)
 * Consulted with the instructor regarding the toplogy.
 * Created a topology with two AP's and 4 WiFi stations with mobility enabled.
